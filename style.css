@@ -1,6 +1,3 @@
-/* ===========================
-   RESET & BASE STYLES (MOBILE FIRST)
-   =========================== */
 * {
   margin: 0;
   padding: 0;
@@ -20,13 +17,10 @@ body {
   padding: 16px;
 }
 
-/* ===========================
-   HEADER & LOGO
-   =========================== */
 header {
   text-align: center;
   padding: 20px;
-  background: linear-gradient(135deg, #f7f9fa 0%, #053988 100%);
+  background: linear-gradient(135deg, #f7f9fa 0%, #e0e2e4 100%);
   color: #fff;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
@@ -38,12 +32,9 @@ header {
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
-/* ===========================
-   NAVIGASI FLEXBOX RESPONSIF
-   =========================== */
 nav {
   display: flex;
-  flex-wrap: wrap; /* Responsif di mobile */
+  flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
   margin: 20px 0;
@@ -69,9 +60,6 @@ nav a.active {
   box-shadow: 0 4px 12px rgba(30,110,230,0.3);
 }
 
-/* ===========================
-   MAIN CONTENT
-   =========================== */
 main {
   width: 90%;
   margin: auto;
@@ -86,10 +74,7 @@ main {
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 
-/* ===========================
-   JUDUL DENGAN BORDER-LEFT
-   =========================== */
-h1, h2 {
+h1, h2, h5 {
   color: #053988;
 }
 
@@ -99,12 +84,9 @@ h2 {
   margin: 20px 0 12px 0;
 }
 
-/* ===========================
-   BIODATA/PROFIL RESPONSIF
-   =========================== */
 .profile {
   display: flex;
-  flex-direction: column; /* Mobile: stack vertikal */
+  flex-direction: column;
   align-items: center;
   gap: 20px;
   background: #fff;
@@ -113,17 +95,15 @@ h2 {
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
-/* Foto bulat di biodata */
 .foto {
   border-radius: 50%;
   width: 120px;
   height: 120px;
   margin: 10px 0;
   object-fit: cover;
-  transition: transform 0.3s; /* agar animasinya halus */
+  transition: transform 0.3s;
 }
 
-/* Efek hover pada parent .profile agar gambar ikut membesar */
 .profile:hover .foto {
   transform: scale(1.08);
   box-shadow: 0 6px 20px rgba(30,110,230,0.15);
@@ -139,12 +119,9 @@ h2 {
   margin-bottom: 12px;
 }
 
-/* ===========================
-   GALERI FLEXBOX RESPONSIF
-   =========================== */
 .galeri {
   display: flex;
-  flex-wrap: wrap; /* Agar responsif */
+  flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
   padding: 10px;
@@ -156,7 +133,7 @@ h2 {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  width: 100%; /* Mobile: 1 kolom penuh */
+  width: 100%;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -180,7 +157,7 @@ h2 {
 }
 .video-responsive {
   position: relative;
-  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  padding-bottom: 56.25%;
   height: 0;
   overflow: hidden;
   border-radius: 12px;
@@ -207,12 +184,8 @@ h2 {
   font-size: 1.05em;
 }
 
-
-/* ===========================
-   TABEL RESPONSIF
-   =========================== */
 .table-wrap {
-  overflow-x: auto; /* Scroll horizontal di mobile */
+  overflow-x: auto;
   background: #fff;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
@@ -247,16 +220,13 @@ tr:nth-child(even) td {
   background: #fff;
 }
 
-/* ===========================
-   FORM FEEDBACK LENGKAP
-   =========================== */
 form {
   background: #fff;
   padding: 28px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   display: flex;
-  flex-direction: column; /* Mobile: 1 kolom */
+  flex-direction: column;
   gap: 18px;
 }
 
@@ -309,17 +279,9 @@ input[type="submit"]:hover {
   box-shadow: 0 6px 16px rgba(30,110,230,0.4);
 }
 
-/* ===========================
-   UTILITY CLASSES
-   =========================== */
 .text-center {
   text-align: center;
 }
-
-/* ===========================
-   MEDIA QUERY: TABLET
-   (600px - 1023px)
-   =========================== */
 @media (min-width: 600px) and (max-width: 1023px) {
   main {
     width: 85%;
@@ -329,7 +291,6 @@ input[type="submit"]:hover {
     gap: 10px;
   }
 
-  /* Profil: 2 kolom (foto kiri, teks kanan) */
   .profile {
     flex-direction: row;
     align-items: flex-start;
@@ -346,12 +307,10 @@ input[type="submit"]:hover {
     text-align: left;
   }
 
-  /* Galeri: 2 kolom (50%-50%) */
   .galeri-item {
     width: calc(50% - 10px);
   }
 
-  /* Form: 2 kolom */
   form {
     flex-direction: row;
     flex-wrap: wrap;
@@ -367,10 +326,6 @@ input[type="submit"]:hover {
   }
 }
 
-/* ===========================
-   MEDIA QUERY: DESKTOP
-   (1024px ke atas)
-   =========================== */
 @media (min-width: 1024px) {
   main {
     width: 80%;
@@ -385,7 +340,6 @@ input[type="submit"]:hover {
     padding: 12px 24px;
   }
 
-  /* Profil: 2 kolom */
   .profile {
     flex-direction: row;
     align-items: center;
@@ -403,12 +357,9 @@ input[type="submit"]:hover {
     text-align: left;
   }
 
-  /* Galeri: 3-4 kolom */
   .galeri-item {
     width: calc(25% - 15px);
   }
-
-  /* Form: 2 kolom dengan textarea penuh */
   form {
     flex-direction: row;
     flex-wrap: wrap;
